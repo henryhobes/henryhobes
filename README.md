@@ -1,3 +1,5 @@
+This is my personal GitHub, for side projects. Most of my activity is on my work account, [hhobin](https://github.com/hhobin).
+
 I work on LLM trade capture at a corporate-bond trading platform. I write the prompts and evals, build the frontend, and deal with it when it breaks.
 
 ## How I build
@@ -27,3 +29,4 @@ In college I co-founded a drone photography business for realtors. I did the sal
 ## Contact
 
 henrybhobin@gmail.com · [LinkedIn](https://www.linkedin.com/in/henry-hobin)
+
